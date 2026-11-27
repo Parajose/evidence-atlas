@@ -4,7 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EvidenceAtlas — Academic Synthesis, Conflict Discovery & Literature Reviews</title>
-  <meta name="description" content="Dependable scholarly workspace for students, researchers, and faculty to synthesize evidence, detect conflicts, map citations, and build literature reviews.">
+  <meta name="description" content="EvidenceAtlas is a dependable academic research platform combining scholarly discovery, Evidence Conflict & Gap Radar, interactive citation maps, and literature review screening matrices.">
+  <meta name="keywords" content="academic research, scholarly search, evidence conflict radar, literature review, citation map, systematic review, OpenAlex, Semantic Scholar, research synthesis">
+  <meta name="author" content="Joseph Tetteh (Parajose)">
+  <link rel="canonical" href="https://parajose.github.io/evidence-atlas/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://parajose.github.io/evidence-atlas/">
+  <meta property="og:title" content="EvidenceAtlas — Academic Synthesis & Literature Review Platform">
+  <meta property="og:description" content="Synthesize evidence, detect epistemic conflicts across methodology axes, explore citation networks, and build literature reviews.">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EvidenceAtlas — Academic Synthesis & Literature Review Platform">
+  <meta name="twitter:description" content="Synthesize evidence, detect epistemic conflicts, explore citation networks, and build literature reviews.">
+
+  <!-- Schema.org WebApplication structured data for Google Search Indexing -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EvidenceAtlas",
+    "url": "https://parajose.github.io/evidence-atlas/",
+    "description": "Unified academic research platform combining scholarly discovery, Evidence Conflict & Gap Radar, citation mapping, and systematic literature review screening.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "author": {
+      "@type": "Person",
+      "name": "Joseph Tetteh (Parajose)",
+      "url": "https://github.com/Parajose"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "15.00",
+      "priceCurrency": "USD",
+      "description": "7-day full access free trial, renews at $15/month"
+    }
+  }
+  </script>
   
   <!-- Design System & Components CSS -->
   <link rel="stylesheet" href="css/design-system.css">
@@ -37,6 +75,7 @@
   <div id="compare-modal" class="modal-overlay" aria-hidden="true"></div>
   <div id="pricing-modal" class="modal-overlay" aria-hidden="true"></div>
   <div id="auth-modal" class="modal-overlay" aria-hidden="true"></div>
+  <div id="integrations-modal" class="modal-overlay" aria-hidden="true"></div>
 
   <!-- Toast Notification Container -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
@@ -60,6 +99,7 @@
   <script src="js/components/alertsView.js"></script>
   <script src="js/components/pricingModal.js"></script>
   <script src="js/components/authModal.js"></script>
+  <script src="js/components/integrationsModal.js"></script>
   
   <!-- App Entry -->
   <script src="js/app.js"></script>

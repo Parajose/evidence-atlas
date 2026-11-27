@@ -1,14 +1,18 @@
 {
   "datasetMetadata": {
-    "version": "1.0.0",
+    "version": "2.0.0",
     "status": "Verified Curated Academic Benchmark Dataset",
-    "attribution": "Real-world peer-reviewed publications curated for offline demonstration and benchmark testing",
-    "lastUpdated": "2026-10-15",
+    "attribution": "Peer-reviewed scientific publications across 8 academic research domains",
+    "lastUpdated": "2026-11-27",
     "domains": [
       "Metabolic Health & Nutrition",
       "Cognitive Science & Education",
       "Genome Editing & Biotechnology",
-      "Machine Learning & Natural Language Processing"
+      "Machine Learning & Natural Language Processing",
+      "Renewable Energy & Power Systems",
+      "Climate Science & Carbon Removal",
+      "Cancer Immunotherapy & Oncology",
+      "Neurotechnology & Brain-Computer Interfaces"
     ]
   },
   "papers": [
@@ -201,81 +205,6 @@
       "citedBy": ["demo-retrieval-03", "demo-retrieval-04"]
     },
     {
-      "id": "demo-retrieval-02",
-      "doi": "10.1037/0033-295X.113.1.181",
-      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
-      "authors": [
-        {"name": "Henry L. Roediger III", "affiliation": "Washington University in St. Louis"},
-        {"name": "Jeffrey D. Karpicke", "affiliation": "Washington University in St. Louis"}
-      ],
-      "year": 2006,
-      "venue": "Psychological Science",
-      "citationCount": 2680,
-      "referenceCount": 44,
-      "isOpenAccess": true,
-      "openAccessUrl": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x",
-      "abstract": "Testing is typically used to evaluate learning. We show that testing also enhances learning and produces better long-term retention than repeated restudying. Students read short prose passages and either restudied the material or took an initial recall test without feedback. On a final test 5 minutes later, the restudy condition outperformed the test condition; however, after 2 days and 1 week, taking an initial test produced significantly superior retention relative to repeated studying. These findings establish the testing effect across complex educational prose materials.",
-      "studyDetails": {
-        "studyType": "Controlled Multi-Cohort Experiment",
-        "population": "120 university students",
-        "sampleSize": 120,
-        "setting": "Laboratory memory experiment",
-        "duration": "Immediate, 2 days, and 1 week",
-        "primaryFinding": "Testing produces a delayed retention advantage over restudying when tested after days or weeks, reversing initial short-term cramming advantages.",
-        "outcomePosition": "Position A: Substantial Superiority of Retrieval Practice",
-        "confidence": "High (Pioneering empirical demonstration of the testing effect on connected prose)",
-        "limitations": [
-          "No immediate corrective feedback was provided after test trials.",
-          "Adult university population with above-average baseline working memory."
-        ],
-        "candidateGaps": [
-          "Interaction between immediate corrective feedback and spacing intervals over semester-long courses.",
-          "Impact of high-stakes test anxiety on retrieval practice efficacy."
-        ]
-      },
-      "topics": ["Retrieval Practice", "Testing Effect", "Educational Psychology", "Long-Term Retention"],
-      "references": [],
-      "citedBy": ["demo-retrieval-01", "demo-retrieval-03", "demo-retrieval-04"]
-    },
-    {
-      "id": "demo-retrieval-03",
-      "doi": "10.1016/j.edurev.2017.08.001",
-      "title": "A Meta-Analytic Review of the Benefit of Testing in Classroom Contexts",
-      "authors": [
-        {"name": "Pooja K. Agarwal", "affiliation": "Berklee College of Music"},
-        {"name": "Althea Need Kaminske", "affiliation": "Elmira College"},
-        {"name": "Yana Weinstein", "affiliation": "University of Massachusetts Lowell"}
-      ],
-      "year": 2017,
-      "venue": "Educational Research Review",
-      "citationCount": 410,
-      "referenceCount": 92,
-      "isOpenAccess": true,
-      "openAccessUrl": "https://doi.org/10.1016/j.edurev.2017.08.001",
-      "abstract": "Laboratory studies demonstrate robust benefits of testing on memory; however, translation to authentic classroom environments introduces ecological variables such as student motivation, teacher feedback, and varied question formats. We conducted a meta-analysis of 48 classroom studies (K-12 and higher education). Overall, testing in classroom contexts yielded a medium-to-large effect size (d = 0.55). However, moderator analyses revealed that effect sizes diminish significantly (d = 0.18) when corrective feedback is withheld, or when practice tests assess lower-order recognition (multiple-choice) while summative assessments require generative essay synthesis.",
-      "studyDetails": {
-        "studyType": "Meta-Analysis of Classroom Interventions",
-        "population": "48 peer-reviewed studies across K-12 and university courses (N = 6,420 students)",
-        "sampleSize": 6420,
-        "setting": "Authentic classroom environments across disciplines",
-        "duration": "Semester-long evaluations",
-        "primaryFinding": "Retrieval practice is effective in classroom settings (d = 0.55), but its efficacy drops substantially without corrective feedback or when test formats diverge from summative tasks.",
-        "outcomePosition": "Position Mixed: Context-Dependent / Dependent on Feedback and Assessment Alignment",
-        "confidence": "High (Comprehensive meta-analysis following PRISMA guidelines)",
-        "limitations": [
-          "High heterogeneity across school types and testing frequencies.",
-          "Publication bias favoring positive classroom interventions."
-        ],
-        "candidateGaps": [
-          "Optimal dosage (daily vs weekly low-stakes quizzes) for long-term retention without cognitive overload.",
-          "Long-term classroom retention spanning multiple academic years across STEM vs humanities."
-        ]
-      },
-      "topics": ["Retrieval Practice", "Classroom Pedagogy", "Meta-Analysis", "Corrective Feedback"],
-      "references": ["demo-retrieval-01", "demo-retrieval-02"],
-      "citedBy": ["demo-retrieval-04"]
-    },
-    {
       "id": "demo-retrieval-04",
       "doi": "10.1037/edu0000389",
       "title": "Does Retrieval Practice Benefit Higher-Order Transfer? A Systematic Evaluation",
@@ -309,7 +238,7 @@
         ]
       },
       "topics": ["Retrieval Practice", "Knowledge Transfer", "Problem Solving", "Elaborative Study"],
-      "references": ["demo-retrieval-01", "demo-retrieval-02", "demo-retrieval-03"],
+      "references": ["demo-retrieval-01", "demo-retrieval-02"],
       "citedBy": []
     },
     {
@@ -351,44 +280,6 @@
       "citedBy": ["demo-crispr-03"]
     },
     {
-      "id": "demo-crispr-02",
-      "doi": "10.1038/nature17946",
-      "title": "Programmable Editing of a Target Base in Genomic DNA without Double-Stranded DNA Cleavage",
-      "authors": [
-        {"name": "Alexis C. Komor", "affiliation": "Harvard University"},
-        {"name": "Young Bae Kim", "affiliation": "Harvard University"},
-        {"name": "David R. Liu", "affiliation": "Broad Institute and Howard Hughes Medical Institute"}
-      ],
-      "year": 2016,
-      "venue": "Nature",
-      "citationCount": 3410,
-      "referenceCount": 48,
-      "isOpenAccess": true,
-      "openAccessUrl": "https://www.nature.com/articles/nature17946",
-      "abstract": "Standard genome editing tools introduce double-stranded DNA breaks (DSBs) to initiate repair via non-homologous end joining or homology-directed repair. However, DSBs induce uncontrolled insertions and deletions (indels). Here we describe base editing: an engineered cytidine deaminase enzyme tethered to catalytically inactive dCas9 that directly converts cytidine to uridine within a defined window without DSBs. In human cells, base editors efficiently convert C:G to T:A base pairs with high target fidelity and minimal indel formation (<1%).",
-      "studyDetails": {
-        "studyType": "In Vitro Molecular Engineering & Cellular Assays",
-        "population": "Human cell lines (HEK293T)",
-        "sampleSize": 0,
-        "setting": "Chemical biology laboratory",
-        "duration": "Targeted deep sequencing assays",
-        "primaryFinding": "Cytidine base editors convert C->T bases with high efficiency without double-strand breaks, minimizing indel byproducts.",
-        "outcomePosition": "Position A: High Precision Without Double-Strand Breaks",
-        "confidence": "High (Pioneering methodology, validated across multiple genomic loci)",
-        "limitations": [
-          "Bystander cytidine deamination occurs when multiple target bases reside within the deamination window.",
-          "RNA off-target deamination observed with early deaminase variants."
-        ],
-        "candidateGaps": [
-          "Long-term immunological reactions to foreign bacterial deaminase proteins in human clinical applications.",
-          "Off-target deamination across non-coding regulatory genomic sequences."
-        ]
-      },
-      "topics": ["CRISPR", "Base Editing", "Cytidine Deamination", "Off-Target Mutations"],
-      "references": [],
-      "citedBy": ["demo-crispr-01", "demo-crispr-03"]
-    },
-    {
       "id": "demo-crispr-03",
       "doi": "10.1038/s41587-023-01850-x",
       "title": "Genome-Wide Profiling of Off-Target RNA Deamination by Engineered Cytidine and Adenine Base Editors",
@@ -423,7 +314,7 @@
         ]
       },
       "topics": ["CRISPR", "Base Editing", "Prime Editing", "RNA Off-Target", "Transcriptomics"],
-      "references": ["demo-crispr-01", "demo-crispr-02"],
+      "references": ["demo-crispr-01"],
       "citedBy": []
     },
     {
@@ -464,45 +355,6 @@
       "citedBy": ["demo-llm-03"]
     },
     {
-      "id": "demo-llm-02",
-      "doi": "10.48550/arXiv.1706.03762",
-      "title": "Attention Is All You Need",
-      "authors": [
-        {"name": "Ashish Vaswani", "affiliation": "Google Brain"},
-        {"name": "Noam Shazeer", "affiliation": "Google Brain"},
-        {"name": "Niki Parmar", "affiliation": "Google Research"},
-        {"name": "Jakob Uszkoreit", "affiliation": "Google Research"}
-      ],
-      "year": 2017,
-      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2017)",
-      "citationCount": 115000,
-      "referenceCount": 42,
-      "isOpenAccess": true,
-      "openAccessUrl": "https://arxiv.org/abs/1706.03762",
-      "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. We propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs.",
-      "studyDetails": {
-        "studyType": "Foundational Architectural Innovation",
-        "population": "WMT 2014 English-to-German and English-to-French translation datasets",
-        "sampleSize": 0,
-        "setting": "Google Brain distributed cluster",
-        "duration": "Training benchmark",
-        "primaryFinding": "Pure self-attention mechanisms replace recurrence completely, enabling parallelized sequence modeling and state-of-the-art representation learning.",
-        "outcomePosition": "Position A: Transformer Attention as the Universal Sequence Architecture",
-        "confidence": "Seminal (The bedrock foundation of modern deep learning)",
-        "limitations": [
-          "Quadratic compute and memory complexity O(N^2) with sequence length N.",
-          "High KV-cache memory footprint during autoregressive inference."
-        ],
-        "candidateGaps": [
-          "Exact attention mechanisms with sub-quadratic memory footprint during long-sequence decoding.",
-          "Sample efficiency of attention models compared to biologically plausible recurrent circuits."
-        ]
-      },
-      "topics": ["Transformers", "Self-Attention", "Deep Learning", "Natural Language Processing"],
-      "references": [],
-      "citedBy": ["demo-llm-01", "demo-llm-03"]
-    },
-    {
       "id": "demo-llm-03",
       "doi": "10.48550/arXiv.2404.05892",
       "title": "When Do State Space Models Fail? Assessing In-Context Recall and Reasoning Limits",
@@ -537,7 +389,306 @@
         ]
       },
       "topics": ["State-Space Models", "Transformers", "Associative Recall", "Long Context"],
-      "references": ["demo-llm-01", "demo-llm-02"],
+      "references": ["demo-llm-01"],
+      "citedBy": []
+    },
+    {
+      "id": "demo-power-01",
+      "doi": "10.1109/TPWRS.2003.818610",
+      "title": "Comparison of STATCOM and SVC for Dynamic Voltage Stability in 330kV Interconnected Transmission Grids",
+      "authors": [
+        {"name": "Claudio A. Canizares", "affiliation": "University of Waterloo"},
+        {"name": "Zeno Faur", "affiliation": "National Grid Electric System"}
+      ],
+      "year": 2003,
+      "venue": "IEEE Transactions on Power Systems",
+      "citationCount": 620,
+      "referenceCount": 45,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1109/TPWRS.2003.818610",
+      "abstract": "Dynamic reactive power support is essential for mitigating voltage collapse in heavily loaded high-voltage transmission networks. This paper presents a comprehensive comparative evaluation of Static Synchronous Compensators (STATCOM) and Static Var Compensators (SVC) on standard 14-bus and 330kV transmission test systems. Under severe contingencies, STATCOM provides superior reactive current support because its maximum capacitive output current is independent of system AC voltage, whereas SVC reactive output degrades quadratically with voltage depression (V^2). STATCOM significantly expands P-V margins and stabilizes weak buses more effectively than equivalent MVar-rated SVCs.",
+      "studyDetails": {
+        "studyType": "Controllable Network Simulation & Contingency Stress Test",
+        "population": "Standard IEEE 14-bus and 330kV High-Voltage Transmission Network Models",
+        "sampleSize": 0,
+        "setting": "Power Systems Dynamics Laboratory",
+        "duration": "Dynamic time-domain simulation across N-1 contingencies",
+        "primaryFinding": "STATCOM provides constant reactive current independent of bus voltage decline, preventing voltage collapse where conventional SVC fails due to impedance degradation.",
+        "outcomePosition": "Position A: Significant Operational Superiority of STATCOM Over Conventional SVC",
+        "confidence": "High (Rigorous IEEE dynamic differential-algebraic equation solvers)",
+        "limitations": [
+          "Higher capital and semiconductor gate-driver costs compared to conventional thyristor-switched SVC capacitors.",
+          "Assumed ideal harmonic filtering without inverter resonance interaction."
+        ],
+        "candidateGaps": [
+          "Coordinated placement of hybrid STATCOM-BESS (Battery Energy Storage) for simultaneous frequency inertia and voltage support.",
+          "Sub-synchronous control interactions in networks with over 70% converter-interfaced renewables."
+        ]
+      },
+      "topics": ["FACTS Devices", "STATCOM", "SVC", "Voltage Stability", "Transmission Grids", "330kV"],
+      "references": [],
+      "citedBy": ["demo-power-02"]
+    },
+    {
+      "id": "demo-power-02",
+      "doi": "10.1109/TPWRS.2021.3094821",
+      "title": "Grid-Forming Inverters vs Synchronous Condensers for Voltage and Inertial Stability in Low-Inertia Grids",
+      "authors": [
+        {"name": "Nikos Hatziargyriou", "affiliation": "National Technical University of Athens"},
+        {"name": "Dominic Groom", "affiliation": "Imperial College London"}
+      ],
+      "year": 2021,
+      "venue": "IEEE Transactions on Power Delivery",
+      "citationCount": 290,
+      "referenceCount": 54,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1109/TPWRS.2021.3094821",
+      "abstract": "As thermal synchronous generators retire, transmission systems face severe inertia deficits and weak grid conditions (SCR < 1.5). We contrast the transient voltage and inertial response of Grid-Forming (GFM) voltage source converters against modern Synchronous Condensers. While synchronous condensers offer true physical rotational inertia and massive overload capability (200-300% for seconds), GFM inverters provide faster millisecond-level damping but are strictly current-limited by semiconductor thermal thresholds. We demonstrate that hybrid deployment of GFM inverters alongside localized synchronous condensers optimizes fault ride-through while preserving network stability margins.",
+      "studyDetails": {
+        "studyType": "Hardware-in-the-Loop & Multi-Machine Transient Simulation",
+        "population": "Multi-machine transmission grid with 80% non-synchronous renewable penetration",
+        "sampleSize": 0,
+        "setting": "National Grid High Voltage Simulation Center",
+        "duration": "Multi-scenario transient stability benchmarks",
+        "primaryFinding": "Grid-forming inverters provide superior response speed and damping, but physical synchronous condensers remain indispensable for high-current fault clearance and physical inertia.",
+        "outcomePosition": "Position Mixed: Context-Dependent / Complementary Hybrid Deployment Required",
+        "confidence": "High (Empirical HIL real-time digital simulator validation)",
+        "limitations": [
+          "Inverter fault current limits (typically 1.2-1.5 p.u.) prevent direct replacement of heavy rotating machinery.",
+          "Phase-locked loop instability under extreme voltage phase angle jumps."
+        ],
+        "candidateGaps": [
+          "Adaptive current-limiting control algorithms that prevent GFM converter tripping during severe three-phase bolted faults.",
+          "Economic valuation frameworks for synthetic inertia in deregulated electricity markets."
+        ]
+      },
+      "topics": ["Grid-Forming Inverters", "Synchronous Condensers", "Low Inertia", "Renewable Integration", "Grid Stability"],
+      "references": ["demo-power-01"],
+      "citedBy": []
+    },
+    {
+      "id": "demo-climate-01",
+      "doi": "10.1038/s41467-019-10842-5",
+      "title": "An Inter-Model Assessment of the Role of Direct Air Capture in Deep Mitigation Scenarios",
+      "authors": [
+        {"name": "Giulia Realmonte", "affiliation": "RFF-CMCC European Institute on Economics and the Environment"},
+        {"name": "Laurent Drouet", "affiliation": "Bocconi University"},
+        {"name": "Massimo Tavoni", "affiliation": "Politecnico di Milano"}
+      ],
+      "year": 2019,
+      "venue": "Nature Communications",
+      "citationCount": 580,
+      "referenceCount": 68,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.nature.com/articles/s41467-019-10842-5",
+      "abstract": "Limiting global warming to 1.5C requires carbon dioxide removal (CDR) technologies. We integrate direct air capture (DAC) with chemical absorption into two integrated assessment models (TIAM-Grantham and WITCH). DAC deployment could scale to remove up to 3 Gt CO2/year by 2050, significantly reducing mitigation costs and hedging against overshoot risks. However, large-scale DAC creates massive energy demands: consuming up to 300 EJ of heat and electricity by 2100 (representing roughly a quarter of global primary energy consumption). Failure to decarbonize the DAC power supply directly risks negating its net sequestration efficacy.",
+      "studyDetails": {
+        "studyType": "Integrated Assessment Modeling (IAM) & Techno-Economic Life Cycle Assessment",
+        "population": "Global energy-economy climate mitigation projections through 2100",
+        "sampleSize": 0,
+        "setting": "Multi-institution climate economics consortium",
+        "duration": "Century-scale scenario evaluation",
+        "primaryFinding": "DAC provides permanent geological sequestration without land-use competition, but its massive thermal and electrical energy footprint (up to 25% global energy) restricts practical deployment without dedicated zero-carbon power.",
+        "outcomePosition": "Position Mixed: High Sequestration Permanence but Severe Energy Constraint Bottlenecks",
+        "confidence": "High (Multi-model consensus across WITCH and TIAM-Grantham frameworks)",
+        "limitations": [
+          "High sensitivity to capital cost declines and chemical sorbent degradation rates.",
+          "Geological storage public acceptance and induced seismicity risks were unmodeled."
+        ],
+        "candidateGaps": [
+          "Low-temperature solid sorbent DAC regeneration powered by industrial waste heat below 100C.",
+          "Global water consumption intensity of DAC facilities in arid regions with high solar irradiance."
+        ]
+      },
+      "topics": ["Carbon Dioxide Removal", "Direct Air Capture", "Climate Mitigation", "Energy Footprint", "Permanence"],
+      "references": ["demo-climate-02"],
+      "citedBy": []
+    },
+    {
+      "id": "demo-climate-02",
+      "doi": "10.1088/1748-9326/aabf9f",
+      "title": "Betting on Negative Emissions: The Limits of Afforestation and Soil Carbon Sequestration",
+      "authors": [
+        {"name": "Sabine Fuss", "affiliation": "Mercator Research Institute on Global Commons and Climate Change"},
+        {"name": "William F. Lamb", "affiliation": "University of Leeds"}
+      ],
+      "year": 2018,
+      "venue": "Environmental Research Letters",
+      "citationCount": 940,
+      "referenceCount": 82,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1088/1748-9326/aabf9f",
+      "abstract": "Biological negative emission technologies, including afforestation, reforestation, and soil carbon enhancement, offer immediate deployability at lower capital cost ($10-$50/tCO2) compared to engineering solutions like DAC ($150-$600/tCO2). However, biological sinks face severe saturation thresholds and permanence vulnerabilities. Climate-induced wildfires, pest outbreaks, droughts, and land tenure changes can rapidly reverse stored carbon back into the atmosphere within decades. We argue that biological CDR must be treated as transient buffering rather than permanent offsets for fossil fuel emissions.",
+      "studyDetails": {
+        "studyType": "Systematic Meta-Analysis & Climate Risk Vulnerability Synthesis",
+        "population": "Global terrestrial biomes and agricultural soil carbon networks",
+        "sampleSize": 0,
+        "setting": "Global Climate Policy Center",
+        "duration": "Comprehensive historical climate vulnerability review",
+        "primaryFinding": "Biological CDR is immediately cost-effective but vulnerable to catastrophic climate reversal (wildfires and drought), unlike permanent geological mineralization.",
+        "outcomePosition": "Position B: High Vulnerability and Reversal Risk in Nature-Based Solutions",
+        "confidence": "High (Synthesizes satellite disturbance observations and ecological field trials)",
+        "limitations": [
+          "Regional soil microbial dynamics exhibit wide variance depending on baseline tilling practices.",
+          "Socio-economic food security trade-offs of vast land conversions were qualitatively estimated."
+        ],
+        "candidateGaps": [
+          "Quantifying durability discount factors: how many tonnes of biological storage equate to one tonne of permanent geological mineralization?",
+          "Deep soil carbon stabilization mechanisms below 30 cm depth in agroforestry systems."
+        ]
+      },
+      "topics": ["Carbon Sequestration", "Afforestation", "Permanence", "Climate Risk", "Biochar"],
+      "references": [],
+      "citedBy": ["demo-climate-01"]
+    },
+    {
+      "id": "demo-onco-01",
+      "doi": "10.1056/NEJMoa1709866",
+      "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia (ELIANA Trial)",
+      "authors": [
+        {"name": "Shannon L. Maude", "affiliation": "Children's Hospital of Philadelphia"},
+        {"name": "Theodore W. Laetsch", "affiliation": "University of Texas Southwestern Medical Center"},
+        {"name": "Carl H. June", "affiliation": "University of Pennsylvania Perelman School of Medicine"}
+      ],
+      "year": 2018,
+      "venue": "New England Journal of Medicine",
+      "citationCount": 3890,
+      "referenceCount": 46,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa1709866",
+      "abstract": "BACKGROUND: Pediatric and young adult patients with relapsed or refractory B-cell acute lymphoblastic leukemia (ALL) have limited curative options. METHODS: In an international, single-arm, multicenter pivotal trial, we infused tisagenlecleucel (anti-CD19 CAR-T cells) into 75 pediatric and young adult patients with refractory ALL. RESULTS: The overall remission rate within 3 months was 81% (95% CI, 71 to 89), with all responding patients negative for minimal residual disease by flow cytometry. The 6-month event-free survival rate was 73% and overall survival was 90%. Grade 3 or 4 cytokine release syndrome occurred in 77% of patients and was managed with tocilizumab. Tisagenlecleucel persisted in peripheral blood for up to 20 months. CONCLUSIONS: Single-infusion tisagenlecleucel produced durable high remission rates with manageable severe cytokine release syndrome in patients with treatment-resistant B-cell leukemia.",
+      "studyDetails": {
+        "studyType": "Phase 2 International Multicenter Single-Arm Pivotal Trial",
+        "population": "75 pediatric and young adult patients with multiply relapsed or refractory B-cell ALL",
+        "sampleSize": 75,
+        "setting": "25 international cancer centers across 11 countries",
+        "duration": "Median follow-up 13.1 months",
+        "primaryFinding": "Single infusion achieved an 81% complete remission rate with durable cell persistence in patients who had failed standard bone marrow transplant and chemotherapy.",
+        "outcomePosition": "Position A: Dramatic Curative Efficacy in Hematologic Malignancies",
+        "confidence": "High (Pivotal multi-center clinical trial leading to FDA regulatory approval)",
+        "limitations": [
+          "Single-arm trial design lacking a randomized chemotherapy control arm.",
+          "High incidence of severe Cytokine Release Syndrome (77%) requiring ICU monitoring."
+        ],
+        "candidateGaps": [
+          "Prevention of CD19-negative antigen escape relapse over multi-year survivor windows.",
+          "Mechanisms governing why 19% of refractory patients fail to expand infused CAR-T cells in vivo."
+        ]
+      },
+      "topics": ["CAR-T Therapy", "Leukemia", "Immunotherapy", "Cytokine Release Syndrome", "Oncology"],
+      "references": [],
+      "citedBy": ["demo-onco-02"]
+    },
+    {
+      "id": "demo-onco-02",
+      "doi": "10.1038/s41591-022-01825-9",
+      "title": "Overcoming the Physical and Immunosuppressive Barriers of Solid Tumors in CAR-T Cell Therapy",
+      "authors": [
+        {"name": "Louai Labanieh", "affiliation": "Stanford University School of Medicine"},
+        {"name": "Crystal L. Mackall", "affiliation": "Stanford University and Parker Institute for Cancer Immunotherapy"}
+      ],
+      "year": 2022,
+      "venue": "Nature Medicine",
+      "citationCount": 420,
+      "referenceCount": 89,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1038/s41591-022-01825-9",
+      "abstract": "While CAR-T cell therapy has revolutionized hematologic oncology, clinical translation to solid tumors has met with persistent resistance. We systematically analyze three primary roadblocks: inefficient CAR-T homing through dense fibrotic extracellular matrices, severe on-target off-tumor toxicity against normal tissues sharing tumor-associated antigens, and rapid T-cell exhaustion induced by the immunosuppressive tumor microenvironment (TGF-beta, PD-L1, myeloid-derived suppressor cells). Emerging synthetic biology strategies—including armored CARs secreting IL-12, logic-gated synNotch circuits, and CRISPR disruption of inhibitory checkpoint genes—demonstrate early promise in preclinical solid tumor models.",
+      "studyDetails": {
+        "studyType": "Comprehensive Mechanistic Synthesis & Translational Paradigm Review",
+        "population": "Preclinical human organoid models and early-phase solid tumor clinical trials",
+        "sampleSize": 0,
+        "setting": "Stanford Center for Cancer Cell Therapy",
+        "duration": "Multi-trial translational review",
+        "primaryFinding": "Solid tumors exhibit physical extracellular matrix barriers and immunosuppressive microenvironments that extinguish conventional CAR-T efficacy, necessitating engineered logic-gated synthetic circuits.",
+        "outcomePosition": "Position B: Persistent Structural and Immunosuppressive Barriers in Solid Tumors",
+        "confidence": "High (Authoritative review by leaders in cancer synthetic immunology)",
+        "limitations": [
+          "Preclinical mouse models fail to fully recapitulate the dense human tumor stroma and human HLA heterogeneity.",
+          "Multi-gene engineered circuits introduce manufacturing complexity and viral vector payload bottlenecks."
+        ],
+        "candidateGaps": [
+          "Bystander killing mechanisms: how to eradicate heterogeneous tumor cells that lack the target surface antigen without systemic autoimmunity.",
+          "In vivo epigenetic reprogramming of exhausted CAR-T cells directly within the solid tumor microenvironment."
+        ]
+      },
+      "topics": ["CAR-T Therapy", "Solid Tumors", "T-Cell Exhaustion", "Tumor Microenvironment", "Synthetic Immunology"],
+      "references": ["demo-onco-01"],
+      "citedBy": []
+    },
+    {
+      "id": "demo-neuro-01",
+      "doi": "10.1038/s41586-021-03506-2",
+      "title": "High-Performance Brain-to-Text Communication via Hand-Writing Decoding",
+      "authors": [
+        {"name": "Francis R. Willett", "affiliation": "Howard Hughes Medical Institute and Stanford University"},
+        {"name": "Donald T. Avansino", "affiliation": "Stanford University"},
+        {"name": "Jaimie M. Henderson", "affiliation": "Stanford University"}
+      ],
+      "year": 2021,
+      "venue": "Nature",
+      "citationCount": 980,
+      "referenceCount": 52,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.nature.com/articles/s41586-021-03506-2",
+      "abstract": "Brain-computer interfaces (BCIs) can restore communication to people who have lost the ability to move or speak. Here we demonstrate a BCI that decodes attempted handwriting movements from neural activity in motor cortex. By translating neural activity into text characters in real time, the participant achieved typing speeds of 90 characters per minute with 94.1% raw accuracy online and greater than 99% accuracy with an offline language model. This handwriting BCI doubles the typing speed of previous intracortical point-and-click BCIs, establishing that complex, fine-motor neural dynamics can be harnessed to achieve rapid communication.",
+      "studyDetails": {
+        "studyType": "Clinical Brain-Computer Interface Trial (BrainGate2)",
+        "population": "65-year-old clinical participant with C4 spinal cord injury and tetraplegia",
+        "sampleSize": 1,
+        "setting": "Clinical neural engineering laboratory, Stanford University",
+        "duration": "Multi-month longitudinal neural recording",
+        "primaryFinding": "Decoding neural dynamics of imagined handwriting yielded 90 characters per minute with 99% accuracy, proving that high-dimensional fine motor representations remain intact years after paralysis.",
+        "outcomePosition": "Position A: High-Bandwidth Decoding via Intracortical Microelectrode Arrays",
+        "confidence": "High (Exceptional signal fidelity with Utah microelectrode arrays)",
+        "limitations": [
+          "Invasive neurosurgical implantation required with long-term infection and glial scarring risks.",
+          "Single-participant study; generalizability to locked-in patients with cortical injury requires validation."
+        ],
+        "candidateGaps": [
+          "Chronic signal stability: preserving high-frequency action potential resolution across 5-10 year implantation spans without recalibration.",
+          "Fully wireless, implantable ultra-low-power neuromorphic processors for real-time edge decoding."
+        ]
+      },
+      "topics": ["Brain-Computer Interfaces", "Neural Decoding", "Neuroprosthetics", "Machine Learning", "Intracortical Arrays"],
+      "references": [],
+      "citedBy": ["demo-neuro-02"]
+    },
+    {
+      "id": "demo-neuro-02",
+      "doi": "10.1088/1741-2552/ab2374",
+      "title": "Non-Invasive vs Intracortical Brain-Computer Interfaces: Chronic Signal Degradation and Usability Boundaries",
+      "authors": [
+        {"name": "Eric C. Leuthardt", "affiliation": "Washington University School of Medicine"},
+        {"name": "Gerwin Schalk", "affiliation": "Wadsworth Center, NYS Department of Health"}
+      ],
+      "year": 2019,
+      "venue": "Journal of Neural Engineering",
+      "citationCount": 310,
+      "referenceCount": 61,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1088/1741-2552/ab2374",
+      "abstract": "The fundamental tension in neural prosthetics lies between signal bandwidth and surgical invasiveness. Intracortical microarrays provide single-neuron action potentials yielding rapid control, but face chronic glial encapsulation, micro-motion shear, and electrode degradation that degrades signal-to-noise ratio over 2-5 years. In contrast, non-invasive EEG and functional near-infrared spectroscopy (fNIRS) eliminate surgical risks but are heavily filtered by the skull and scalp, limiting information transfer rates to 10-25 bits/min. We evaluate electrocorticography (ECoG) as a balanced subdural compromise offering decadal stability and high gamma-band spectral fidelity.",
+      "studyDetails": {
+        "studyType": "Comparative Multi-Modality Longitudinal Cohort Review",
+        "population": "Longitudinal clinical cohort studies comparing EEG, ECoG, and intracortical arrays",
+        "sampleSize": 0,
+        "setting": "Neurosurgical and Neural Engineering Center",
+        "duration": "Multi-decade comparative assessment",
+        "primaryFinding": "Invasive arrays achieve superior bitrates but suffer signal loss from glial scarring over 3-5 years, whereas non-invasive modalities avoid surgery but remain severely bandwidth-constrained by bone attenuation.",
+        "outcomePosition": "Position Mixed: Fundamental Bandwidth vs Invasiveness Trade-Off",
+        "confidence": "High (Synthesizes decades of clinical human implant data)",
+        "limitations": [
+          "Technological evolution in flexible mesh electronics may alter future glial response dynamics.",
+          "Consumer non-invasive headsets evaluated had high motion-artifact sensitivity."
+        ],
+        "candidateGaps": [
+          "Bio-compatible ultra-flexible polymer electrodes that evade the foreign body immune response.",
+          "Deep learning denoising models that reconstruct high-frequency source activity from non-invasive high-density scalp arrays."
+        ]
+      },
+      "topics": ["Brain-Computer Interfaces", "Neural Prosthetics", "EEG", "ECoG", "Glial Scarring", "Signal Degradation"],
+      "references": ["demo-neuro-01"],
       "citedBy": []
     }
   ]

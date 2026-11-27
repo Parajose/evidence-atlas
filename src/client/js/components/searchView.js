@@ -30,6 +30,30 @@ const SearchView = {
             </button>
           </form>
 
+          <!-- Domain Explorer Quick Filter Pills -->
+          <div style="margin-bottom: 16px;">
+            <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px;">
+              Explore Benchmark Research Domains:
+            </div>
+            <div class="domain-pills-wrap" style="display: flex; flex-wrap: wrap; gap: 8px;">
+              ${(window.EvidenceAtlasEmbeddedData?.domains || [
+                { id: "metabolic", name: "Metabolic Health", icon: "🥑", query: "intermittent fasting caloric restriction insulin sensitivity" },
+                { id: "cognitive", name: "Cognitive Science", icon: "🧠", query: "retrieval practice testing effect memory" },
+                { id: "crispr", name: "Genome Editing", icon: "🧬", query: "CRISPR prime editing base editing off-target" },
+                { id: "ai", name: "Machine Learning", icon: "🤖", query: "mamba selective state space models transformers" },
+                { id: "power", name: "Power Systems", icon: "⚡", query: "STATCOM SVC voltage stability 330kV transmission" },
+                { id: "climate", name: "Carbon Removal", icon: "🌍", query: "direct air capture carbon dioxide removal permanence" },
+                { id: "onco", name: "Immunotherapy", icon: "🔬", query: "CAR-T therapy solid tumors cytokine release syndrome" },
+                { id: "bci", name: "Neural Interfaces", icon: "📡", query: "brain computer interface handwriting decoding" }
+              ]).map(d => `
+                <button type="button" class="btn btn-secondary btn-sm domain-chip" data-query="${d.query}" style="border-radius: var(--radius-full); font-size: 0.82rem; padding: 4px 12px; display: inline-flex; align-items: center; gap: 6px;">
+                  <span>${d.icon}</span>
+                  <span>${d.name}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
           <!-- Search Filters -->
           <div class="search-filters-bar">
             <div class="filter-group">
@@ -192,6 +216,16 @@ const SearchView = {
       if (!q) return;
 
       SearchView.executeSearch(q);
+    });
+
+    // Domain Chip Click Handler
+    document.querySelectorAll('.domain-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        const query = chip.getAttribute('data-query');
+        const input = document.getElementById('search-input');
+        if (input) input.value = query;
+        SearchView.executeSearch(query);
+      });
     });
 
     // Filter changes

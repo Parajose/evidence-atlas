@@ -36,6 +36,10 @@ const NavComponent = {
           </nav>
 
           <div class="header-actions">
+            <button class="btn btn-secondary btn-sm" id="btn-open-integrations" title="Configure Live Scholarly API Keys">
+              <span>⚙ APIs</span>
+            </button>
+
             <button class="trial-badge" id="btn-trial-pill" title="View Plan & Subscription">
               <span>⏳</span>
               <span>Trial: ${daysLeft}d left ($15/mo)</span>
@@ -51,6 +55,10 @@ const NavComponent = {
   },
 
   attachEvents() {
+    document.getElementById('btn-open-integrations')?.addEventListener('click', () => {
+      IntegrationsModal.open();
+    });
+
     document.getElementById('btn-trial-pill')?.addEventListener('click', () => {
       PricingModal.open();
     });
