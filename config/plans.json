@@ -1,0 +1,71 @@
+{
+  "productName": "EvidenceAtlas",
+  "currency": "USD",
+  "trial": {
+    "durationDays": 7,
+    "description": "7-day full access free trial with no upfront payment required",
+    "featuresIncluded": [
+      "Unlimited natural language & keyword searches",
+      "Full Evidence Conflict and Gap Radar analysis",
+      "Interactive Citation & Topic Map visualization",
+      "Unlimited research projects and screening matrix",
+      "Full-text passage verification and AI synthesis",
+      "BibTeX, RIS, and CSV exports",
+      "Up to 3 active research alert monitors"
+    ]
+  },
+  "plans": [
+    {
+      "id": "free_tier",
+      "name": "Community / Free",
+      "monthlyPrice": 0,
+      "annualPrice": 0,
+      "billingCycle": "forever",
+      "description": "Essential scholarly search and paper exploration for individual students and casual readers.",
+      "limits": {
+        "searchesPerMonth": 25,
+        "activeProjects": 2,
+        "savedPapersPerProject": 20,
+        "radarAnalysesPerMonth": 5,
+        "citationMapDepth": 1,
+        "exportFormats": ["CSV"],
+        "alertMonitors": 1
+      },
+      "cta": "Current Tier"
+    },
+    {
+      "id": "premium_monthly",
+      "name": "Researcher Premium",
+      "monthlyPrice": 15,
+      "annualPrice": 144,
+      "billingCycle": "month",
+      "trialDays": 7,
+      "description": "Comprehensive academic workspace for graduate students, postdocs, faculty, and clinical researchers.",
+      "limits": {
+        "searchesPerMonth": -1,
+        "activeProjects": -1,
+        "savedPapersPerProject": -1,
+        "radarAnalysesPerMonth": -1,
+        "citationMapDepth": 3,
+        "exportFormats": ["BibTeX", "RIS", "CSV"],
+        "alertMonitors": 25
+      },
+      "features": [
+        "7-day risk-free trial (USD $15/month afterwards)",
+        "Unrestricted Evidence Conflict and Gap Radar runs",
+        "Deep multi-hop citation chasing & author networks",
+        "Unlimited literature review projects & synthesis matrices",
+        "Custom screening protocols (Inclusion / Exclusion reasons)",
+        "Daily & weekly newly indexed paper alert notifications",
+        "Direct export to Zotero, Mendeley, EndNote, and Overleaf",
+        "Cancel anytime with one click in the customer portal"
+      ],
+      "cta": "Start 7-Day Free Trial"
+    }
+  ],
+  "disclosures": {
+    "trialNotice": "Your 7-day free trial gives you full Researcher Premium access. After 7 days, your subscription renews at USD $15.00 per month unless canceled. You can cancel anytime before the trial ends and will not be charged.",
+    "cancellationPolicy": "Cancel anytime from your account settings or Stripe Customer Portal. Upon cancellation, your access remains active until the end of the current billing cycle.",
+    "dataPrivacy": "EvidenceAtlas does not store your credit card details. All billing is handled directly through Stripe."
+  }
+}

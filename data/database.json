@@ -1,0 +1,171 @@
+{
+  "users": [
+    {
+      "id": "user-demo-001",
+      "email": "researcher@evidenceatlas.org",
+      "name": "Dr. Alex Morgan",
+      "institution": "Institute for Advanced Scientific Studies",
+      "role": "Senior Research Fellow",
+      "passwordHash": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+      "createdAt": "2026-11-20T10:00:00Z",
+      "subscription": {
+        "status": "trialing",
+        "planId": "premium_monthly",
+        "planName": "Researcher Premium",
+        "trialStartDate": "2026-11-20T10:00:00Z",
+        "trialEndsAt": "2026-11-27T10:00:00Z",
+        "currentPeriodEnd": "2026-12-27T10:00:00Z",
+        "cancelAtPeriodEnd": false,
+        "stripeCustomerId": "cus_demo_test_12345"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-fasting-01",
+      "userId": "user-demo-001",
+      "title": "Metabolic Impact of Intermittent Fasting vs Caloric Restriction",
+      "researchQuestion": "Does time-restricted feeding confer metabolic or insulin sensitivity improvements independent of caloric deficit?",
+      "description": "Systematic evaluation of randomized controlled trials and isocaloric crossover studies evaluating intermittent fasting, insulin kinetics, and lean mass retention.",
+      "tags": ["Metabolism", "Nutrition", "Clinical Trials", "Insulin Sensitivity"],
+      "createdAt": "2026-11-20T11:30:00Z",
+      "updatedAt": "2026-11-24T16:00:00Z"
+    },
+    {
+      "id": "proj-retrieval-02",
+      "userId": "user-demo-001",
+      "title": "Cognitive Mechanisms of Retrieval Practice in Authentic Pedagogy",
+      "researchQuestion": "Under what boundary conditions does testing produce transfer to higher-order novel problem solving?",
+      "description": "Meta-analytic and experimental synthesis contrasting direct retention against structural transfer across educational settings.",
+      "tags": ["Cognitive Science", "Memory", "Pedagogy", "Retrieval Practice"],
+      "createdAt": "2026-11-21T09:15:00Z",
+      "updatedAt": "2026-11-23T14:20:00Z"
+    }
+  ],
+  "savedPapers": [
+    {
+      "id": "save-01",
+      "projectId": "proj-fasting-01",
+      "userId": "user-demo-001",
+      "paperId": "demo-fasting-01",
+      "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
+      "authors": ["Deying Liu", "Yan Huang", "Cunchuan Wang"],
+      "year": 2022,
+      "venue": "New England Journal of Medicine",
+      "doi": "10.1056/NEJMoa2103283",
+      "screeningStatus": "included",
+      "exclusionReason": null,
+      "notes": "Landmark 12-month RCT (n=139). Found no difference between 8h TRF + CR vs CR alone. Important finding: isocaloric matching eliminates weight loss advantage.",
+      "tags": ["RCT", "12-Month", "High Rigor"],
+      "savedAt": "2026-11-20T12:00:00Z"
+    },
+    {
+      "id": "save-02",
+      "projectId": "proj-fasting-01",
+      "userId": "user-demo-001",
+      "paperId": "demo-fasting-02",
+      "title": "Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes",
+      "authors": ["Elizabeth F. Sutton", "Robbie Beyl", "Courtney M. Peterson"],
+      "year": 2018,
+      "venue": "Cell Metabolism",
+      "doi": "10.1016/j.cmet.2018.04.010",
+      "screeningStatus": "included",
+      "exclusionReason": null,
+      "notes": "Eucaloric metabolic ward study showing circadian alignment benefits independent of weight loss. Caveat: sample size is only 8 prediabetic men.",
+      "tags": ["Eucaloric", "Circadian", "Small Sample"],
+      "savedAt": "2026-11-20T12:05:00Z"
+    },
+    {
+      "id": "save-03",
+      "projectId": "proj-fasting-01",
+      "userId": "user-demo-001",
+      "paperId": "demo-fasting-04",
+      "title": "Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Overweight and Obese Adults (TREAT Trial)",
+      "authors": ["Dylan A. Lowe", "Nancy Wu", "Ethan J. Weiss"],
+      "year": 2020,
+      "venue": "JAMA Internal Medicine",
+      "doi": "10.1001/jamainternmed.2020.4153",
+      "screeningStatus": "included",
+      "exclusionReason": null,
+      "notes": "UCSF TREAT trial: 16:8 ad-libitum fasting did not show weight benefit over 3 meals and showed decrease in appendicular lean mass. Must highlight lean mass preservation requirement.",
+      "tags": ["JAMA", "Lean Mass", "Free-Living"],
+      "savedAt": "2026-11-20T12:10:00Z"
+    },
+    {
+      "id": "save-04",
+      "projectId": "proj-retrieval-02",
+      "userId": "user-demo-001",
+      "paperId": "demo-retrieval-01",
+      "title": "The Critical Importance of Retrieval Practice in Long-Term Retention",
+      "authors": ["Jeffrey D. Karpicke", "Henry L. Roediger III"],
+      "year": 2008,
+      "venue": "Science",
+      "doi": "10.1126/science.1122587",
+      "screeningStatus": "included",
+      "exclusionReason": null,
+      "notes": "Foundational Science paper showing 80% vs 35% retention after 1 week. Key reference for our introduction.",
+      "tags": ["Foundational", "Lab Experiment"],
+      "savedAt": "2026-11-21T09:30:00Z"
+    },
+    {
+      "id": "save-05",
+      "projectId": "proj-retrieval-02",
+      "userId": "user-demo-001",
+      "paperId": "demo-retrieval-04",
+      "title": "Does Retrieval Practice Benefit Higher-Order Transfer? A Systematic Evaluation",
+      "authors": ["Sean H. K. Kang", "Katherine A. Rawson"],
+      "year": 2021,
+      "venue": "Journal of Educational Psychology",
+      "doi": "10.1037/edu0000389",
+      "screeningStatus": "included",
+      "exclusionReason": null,
+      "notes": "Crucial paper representing the boundary condition: testing enhances verbatim recall, but does not outperform restudy on structural transfer without explicit concept schema scaffolds.",
+      "tags": ["Boundary Condition", "Transfer Failure", "High Rigor"],
+      "savedAt": "2026-11-21T09:40:00Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-01",
+      "userId": "user-demo-001",
+      "title": "Selective State Space Models in LLMs",
+      "query": "selective state space models language modeling mamba",
+      "frequency": "weekly",
+      "status": "active",
+      "lastChecked": "2026-11-24T08:00:00Z",
+      "newCount": 3,
+      "notifications": [
+        {
+          "id": "notif-01",
+          "paperTitle": "When Do State Space Models Fail? Assessing In-Context Recall and Reasoning Limits",
+          "authors": "Samy Jelassi et al.",
+          "year": 2024,
+          "venue": "ICLR Workshop",
+          "date": "2026-11-24T08:00:00Z",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "alert-02",
+      "userId": "user-demo-001",
+      "title": "Prime Editing Off-Target Profiles",
+      "query": "prime editing vs base editing off-target safety in vivo",
+      "frequency": "daily",
+      "status": "active",
+      "lastChecked": "2026-11-25T06:00:00Z",
+      "newCount": 1,
+      "notifications": [
+        {
+          "id": "notif-02",
+          "paperTitle": "Genome-Wide Profiling of Off-Target RNA Deamination by Engineered Cytidine and Adenine Base Editors",
+          "authors": "Haifeng Wang et al.",
+          "year": 2023,
+          "venue": "Nature Biotechnology",
+          "date": "2026-11-25T06:00:00Z",
+          "read": false
+        }
+      ]
+    }
+  ]
+}

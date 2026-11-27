@@ -1,0 +1,332 @@
+/* EvidenceAtlas - Evidence Conflict and Gap Radar Styling */
+
+.radar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.radar-hero-header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.radar-hero-header::after {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(13, 148, 136, 0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.radar-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.radar-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(13, 148, 136, 0.25);
+  border: 1px solid rgba(13, 148, 136, 0.5);
+  color: #2dd4bf;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.radar-hero-title {
+  color: white;
+  font-size: 1.55rem;
+  margin-bottom: 8px;
+}
+
+.radar-hero-subtitle {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+/* Evidence Strength Meter */
+.evidence-strength-box {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.meter-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.score-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #0d9488;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  box-shadow: 0 0 12px rgba(13, 148, 136, 0.5);
+}
+
+.score-circle span {
+  font-size: 0.65rem;
+  font-weight: 500;
+  opacity: 0.8;
+  text-transform: uppercase;
+}
+
+.meter-text h4 {
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.meter-text p {
+  color: #cbd5e1;
+  font-size: 0.82rem;
+  margin: 0;
+  max-width: 550px;
+}
+
+.meter-caveat {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* Positions Comparison Grid */
+.positions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 20px;
+}
+
+.position-card {
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  border: 1px solid var(--border-light);
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.position-card.pos-a {
+  border-top: 4px solid var(--color-accent-teal);
+}
+
+.position-card.pos-b {
+  border-top: 4px solid var(--color-accent-coral);
+}
+
+.position-card.pos-mixed {
+  border-top: 4px solid var(--color-accent-amber);
+}
+
+.position-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.position-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.pos-a .position-tag { background: var(--color-accent-teal-subtle); color: var(--color-accent-teal); }
+.pos-b .position-tag { background: var(--color-accent-coral-subtle); color: var(--color-accent-coral); }
+.pos-mixed .position-tag { background: var(--color-accent-amber-subtle); color: var(--color-accent-amber); }
+
+.position-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.position-summary {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.position-papers-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.position-paper-item {
+  background: var(--bg-surface-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.position-paper-item:hover {
+  background: white;
+  border-color: var(--border-medium);
+  box-shadow: var(--shadow-sm);
+}
+
+.pos-paper-title {
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.pos-paper-authors {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+/* Divergence Explanations: Why studies disagree */
+.divergence-section {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.divergence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.divergence-card {
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.divergence-axis-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.divergence-obs {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Candidate Gaps */
+.gaps-section {
+  background: white;
+  border: 1px solid rgba(217, 119, 6, 0.25);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.candidate-gap-card {
+  background: var(--color-accent-amber-subtle);
+  border-left: 4px solid var(--color-accent-amber);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.gap-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.gap-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.gap-text {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #78350f;
+  margin-bottom: 6px;
+}
+
+.gap-origin {
+  font-size: 0.8rem;
+  color: #92400e;
+}
+
+/* Verbatim Passage Popover */
+.passage-popover {
+  background: white;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  box-shadow: var(--shadow-lg);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-main);
+  max-width: 420px;
+  z-index: 500;
+}
+
+.passage-quote {
+  border-left: 3px solid var(--color-primary-light);
+  padding-left: 10px;
+  margin: 6px 0;
+  color: var(--text-muted);
+  font-style: italic;
+}

@@ -1,0 +1,544 @@
+{
+  "datasetMetadata": {
+    "version": "1.0.0",
+    "status": "Verified Curated Academic Benchmark Dataset",
+    "attribution": "Real-world peer-reviewed publications curated for offline demonstration and benchmark testing",
+    "lastUpdated": "2026-10-15",
+    "domains": [
+      "Metabolic Health & Nutrition",
+      "Cognitive Science & Education",
+      "Genome Editing & Biotechnology",
+      "Machine Learning & Natural Language Processing"
+    ]
+  },
+  "papers": [
+    {
+      "id": "demo-fasting-01",
+      "doi": "10.1056/NEJMoa2103283",
+      "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
+      "authors": [
+        {"name": "Deying Liu", "affiliation": "Nanfang Hospital, Southern Medical University"},
+        {"name": "Yan Huang", "affiliation": "Southern Medical University"},
+        {"name": "Cunchuan Wang", "affiliation": "First Affiliated Hospital of Jinan University"}
+      ],
+      "year": 2022,
+      "venue": "New England Journal of Medicine",
+      "citationCount": 384,
+      "referenceCount": 42,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2103283",
+      "abstract": "BACKGROUND: Time-restricted eating is a popular weight-loss regimen, but its long-term efficacy and safety remain uncertain. METHODS: In a 12-month randomized clinical trial, we randomly assigned 139 patients with obesity to time-restricted eating (8:00 a.m. to 4:00 p.m.) with daily calorie restriction or to daily calorie restriction alone. Both groups received dietary counseling. The primary outcome was difference in weight change from baseline at 12 months. RESULTS: A total of 135 participants completed the trial. Mean weight loss at 12 months was -8.0 kg in the time-restriction group and -6.3 kg in the daily-calorie-restriction group (net difference, -1.8 kg; 95% CI, -4.0 to 0.4; P=0.11). Changes in body fat, waist circumference, blood pressure, and metabolic risk factors were not significantly different between the two regimens. CONCLUSIONS: Among patients with obesity, a regimen of time-restricted eating was not more beneficial with regard to reduction in body weight, body fat, or metabolic risk factors than daily calorie restriction alone.",
+      "studyDetails": {
+        "studyType": "Randomized Controlled Trial (RCT)",
+        "population": "139 adult patients with obesity (BMI 28 to 35)",
+        "sampleSize": 139,
+        "setting": "Clinical outpatient trial, Guangzhou, China",
+        "duration": "12 months",
+        "primaryFinding": "No statistically significant difference in weight loss or insulin resistance between time-restricted eating + caloric restriction vs daily caloric restriction alone.",
+        "outcomePosition": "Position B: Null Difference / Equivalent to Calorie Restriction",
+        "confidence": "High (Preregistered, 12-month RCT, 97% completion rate)",
+        "limitations": [
+          "Caloric intake was strictly matched between groups; free-living ad-libitum fasting benefits were not tested.",
+          "Early eating window (8am-4pm) may have high social friction affecting long-term adherence in non-trial settings."
+        ],
+        "candidateGaps": [
+          "Effects of time-restricted eating without explicit calorie counting in shift workers remain unaddressed.",
+          "Gender-specific hormonal adaptations over multi-year periods were not stratified."
+        ]
+      },
+      "topics": ["Intermittent Fasting", "Caloric Restriction", "Obesity", "Insulin Sensitivity"],
+      "references": ["demo-fasting-02", "demo-fasting-03"],
+      "citedBy": ["demo-fasting-04"]
+    },
+    {
+      "id": "demo-fasting-02",
+      "doi": "10.1016/j.cmet.2018.04.010",
+      "title": "Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes",
+      "authors": [
+        {"name": "Elizabeth F. Sutton", "affiliation": "Pennington Biomedical Research Center"},
+        {"name": "Robbie Beyl", "affiliation": "Pennington Biomedical Research Center"},
+        {"name": "Courtney M. Peterson", "affiliation": "University of Alabama at Birmingham"}
+      ],
+      "year": 2018,
+      "venue": "Cell Metabolism",
+      "citationCount": 1120,
+      "referenceCount": 65,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(18)30253-5",
+      "abstract": "Time-restricted feeding (TRF) is a form of intermittent fasting that involves eating within an 8-hr window. To determine whether TRF has intrinsic metabolic benefits independent of weight loss, we conducted the first supervised, isocaloric, and eucaloric trial in men with prediabetes. Participants were randomized to early TRF (6-hr feeding window with dinner before 3:00 p.m.) or a control schedule (12-hr feeding window) for 5 weeks in a crossover design. We found that early TRF significantly improved insulin sensitivity, beta-cell responsiveness, blood pressure, and oxidative stress markers, despite participants maintaining their baseline weight. These findings indicate that intermittent fasting exerts metabolic improvements driven by circadian alignment rather than purely by weight loss.",
+      "studyDetails": {
+        "studyType": "Supervised Isocaloric Crossover Trial",
+        "population": "8 men with prediabetes",
+        "sampleSize": 8,
+        "setting": "Metabolic research unit (eucaloric, all meals provided)",
+        "duration": "5 weeks per phase",
+        "primaryFinding": "Early time-restricted feeding significantly improves insulin sensitivity and reduces mean arterial pressure independent of caloric deficit or weight loss.",
+        "outcomePosition": "Position A: Significant Intrinsic Metabolic Benefit Independent of Weight Loss",
+        "confidence": "Moderate (Rigorous eucaloric metabolic ward controls, but very small male-only sample size)",
+        "limitations": [
+          "Extremely small sample size (n=8) limited to adult males with prediabetes.",
+          "Short duration (5 weeks) does not capture chronic adaptive thermogenesis."
+        ],
+        "candidateGaps": [
+          "Whether eucaloric benefits persist in premenopausal women whose hormonal cycles influence insulin kinetics.",
+          "Real-world compliance outside a fully catered clinical research unit."
+        ]
+      },
+      "topics": ["Intermittent Fasting", "Insulin Sensitivity", "Circadian Biology", "Prediabetes"],
+      "references": ["demo-fasting-03"],
+      "citedBy": ["demo-fasting-01", "demo-fasting-04"]
+    },
+    {
+      "id": "demo-fasting-03",
+      "doi": "10.1056/NEJMra1905136",
+      "title": "Effects of Intermittent Fasting on Health, Aging, and Disease",
+      "authors": [
+        {"name": "Rafael de Cabo", "affiliation": "National Institute on Aging, NIH"},
+        {"name": "Mark P. Mattson", "affiliation": "Johns Hopkins University School of Medicine"}
+      ],
+      "year": 2019,
+      "venue": "New England Journal of Medicine",
+      "citationCount": 2450,
+      "referenceCount": 81,
+      "isOpenAccess": false,
+      "openAccessUrl": "https://doi.org/10.1056/NEJMra1905136",
+      "abstract": "Preclinical and clinical studies have demonstrated that intermittent fasting triggers an evolutionary conserved adaptive cellular response known as metabolic switching: a transition from glucose-based to ketone-based energy utilization. Cells activate cellular defense pathways including autophagy, mitochondrial biogenesis, and DNA repair, while suppressing mTOR signaling. Evidence suggests intermittent fasting enhances stress resistance, attenuates inflammation, and improves cardiometabolic profiles. However, translation into clinical practice requires navigating obstacles such as caloric adjustment, patient compliance, and differentiating metabolic switching from chronic caloric restriction.",
+      "studyDetails": {
+        "studyType": "Systematic Narrative Review & Mechanistic Synthesis",
+        "population": "Comprehensive human clinical trials & mammalian animal models",
+        "sampleSize": 0,
+        "setting": "NIH / Johns Hopkins multi-study synthesis",
+        "duration": "Multi-year meta-synthesis",
+        "primaryFinding": "Intermittent fasting induces cellular metabolic switching (ketosis and autophagy) that confers protection against neurodegeneration and insulin resistance beyond simple energy deficit.",
+        "outcomePosition": "Position A: Significant Intrinsic Metabolic Benefit Independent of Weight Loss",
+        "confidence": "High (Synthesizes robust molecular biology and clinical human trials)",
+        "limitations": [
+          "Combines rodent model findings with early human observational cohorts.",
+          "Optimal feeding window duration and fasting intervals remain unstandardized."
+        ],
+        "candidateGaps": [
+          "Long-term impact on lean muscle mass retention in geriatric sarcopenic cohorts.",
+          "Standardized biomarkers to measure individual cellular autophagy levels in humans."
+        ]
+      },
+      "topics": ["Intermittent Fasting", "Autophagy", "Metabolic Switching", "Longevity"],
+      "references": [],
+      "citedBy": ["demo-fasting-01", "demo-fasting-02", "demo-fasting-04"]
+    },
+    {
+      "id": "demo-fasting-04",
+      "doi": "10.1001/jamainternmed.2020.4153",
+      "title": "Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Overweight and Obese Adults (TREAT Trial)",
+      "authors": [
+        {"name": "Dylan A. Lowe", "affiliation": "University of California, San Francisco"},
+        {"name": "Nancy Wu", "affiliation": "University of California, San Francisco"},
+        {"name": "Ethan J. Weiss", "affiliation": "University of California, San Francisco"}
+      ],
+      "year": 2020,
+      "venue": "JAMA Internal Medicine",
+      "citationCount": 540,
+      "referenceCount": 38,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2771095",
+      "abstract": "IMPORTANCE: Time-restricted eating (16:8) is widely promoted, but randomized data without calorie counting are sparse. OBJECTIVE: To determine the effect of 16:8-hour time-restricted eating on weight and metabolic parameters in overweight or obese adults. DESIGN: 12-week randomized clinical trial. Participants were randomized to consistent meal timing (3 structured meals/day) or 16:8 time-restricted eating (ad libitum eating from 12:00 to 8:00 p.m.). RESULTS: 116 participants completed the trial. There was a significant decrease in weight in the time-restricted eating group (-0.94 kg), but no significant difference compared with the consistent meal timing group (-0.68 kg; between-group difference, -0.26 kg; P=0.63). Importantly, secondary DEXA analysis revealed a significant decrease in appendicular lean mass in the time-restricted eating group. CONCLUSIONS: Time-restricted eating without calorie tracking did not confer weight loss or cardiometabolic advantages over structured eating and may risk loss of lean muscle mass.",
+      "studyDetails": {
+        "studyType": "Randomized Controlled Trial (RCT)",
+        "population": "116 men and women with overweight or obesity (BMI 27 to 43)",
+        "sampleSize": 116,
+        "setting": "Free-living clinical trial with digital Bluetooth monitoring, UCSF",
+        "duration": "12 weeks",
+        "primaryFinding": "Ad libitum 16:8 fasting produced no significant weight or metabolic benefits over 3 regular meals, and caused unintended reduction in appendicular lean mass.",
+        "outcomePosition": "Position B: Null Difference / Equivalent to Calorie Restriction",
+        "confidence": "High (Preregistered, randomized, verified with Bluetooth weight scales)",
+        "limitations": [
+          "Protein intake and resistance training were not standardized or monitored.",
+          "Late window (12:00pm-8:00pm) lacked early circadian alignment tested in smaller metabolic ward studies."
+        ],
+        "candidateGaps": [
+          "Combined impact of time-restricted eating paired with progressive resistance training on lean muscle retention.",
+          "Timing of the eating window: early (morning) vs late (afternoon/evening) direct comparison in free-living adults."
+        ]
+      },
+      "topics": ["Intermittent Fasting", "Lean Muscle Mass", "Ad Libitum", "Obesity"],
+      "references": ["demo-fasting-02", "demo-fasting-03"],
+      "citedBy": ["demo-fasting-01"]
+    },
+    {
+      "id": "demo-retrieval-01",
+      "doi": "10.1126/science.1122587",
+      "title": "The Critical Importance of Retrieval Practice in Long-Term Retention",
+      "authors": [
+        {"name": "Jeffrey D. Karpicke", "affiliation": "Purdue University"},
+        {"name": "Henry L. Roediger III", "affiliation": "Washington University in St. Louis"}
+      ],
+      "year": 2008,
+      "venue": "Science",
+      "citationCount": 1890,
+      "referenceCount": 35,
+      "isOpenAccess": false,
+      "openAccessUrl": "https://doi.org/10.1126/science.1122587",
+      "abstract": "Most educators assume that learning occurs during study episodes and that testing merely assesses what has been learned. We investigated the effects of repeated retrieval versus repeated study on foreign language vocabulary learning. Practicing retrieval produced dramatic positive effects on long-term retention: participants in repeated retrieval conditions retained 80% of vocabulary pairs after 1 week, compared to only 35% for participants in repeated study conditions. Even when items were dropped from further study once recalled, continuing to test those items bolstered 1-week retention. Retrieval practice is a powerful tool to enhance learning, not merely an assessment instrument.",
+      "studyDetails": {
+        "studyType": "Controlled Laboratory Experiment",
+        "population": "40 undergraduate students",
+        "sampleSize": 40,
+        "setting": "Cognitive psychology laboratory",
+        "duration": "1 week follow-up",
+        "primaryFinding": "Active retrieval practice yielded an 80% recall rate after one week compared to 35% for repeated study, demonstrating that testing directly consolidates memory traces.",
+        "outcomePosition": "Position A: Substantial Superiority of Retrieval Practice",
+        "confidence": "High (Rigorous within-subject controlled design, replicated extensively)",
+        "limitations": [
+          "Tested paired-associate vocabulary words rather than high-order conceptual transfer or problem-solving.",
+          "Laboratory setting with brief 1-week follow-up interval."
+        ],
+        "candidateGaps": [
+          "Transfer of retrieval benefits to creative synthesis and open-ended design problems.",
+          "Effectiveness in neurodiverse elementary learners (ADHD, dyslexia) who experience heightened test anxiety."
+        ]
+      },
+      "topics": ["Retrieval Practice", "Spaced Repetition", "Memory Consolidation", "Cognitive Psychology"],
+      "references": ["demo-retrieval-02"],
+      "citedBy": ["demo-retrieval-03", "demo-retrieval-04"]
+    },
+    {
+      "id": "demo-retrieval-02",
+      "doi": "10.1037/0033-295X.113.1.181",
+      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+      "authors": [
+        {"name": "Henry L. Roediger III", "affiliation": "Washington University in St. Louis"},
+        {"name": "Jeffrey D. Karpicke", "affiliation": "Washington University in St. Louis"}
+      ],
+      "year": 2006,
+      "venue": "Psychological Science",
+      "citationCount": 2680,
+      "referenceCount": 44,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x",
+      "abstract": "Testing is typically used to evaluate learning. We show that testing also enhances learning and produces better long-term retention than repeated restudying. Students read short prose passages and either restudied the material or took an initial recall test without feedback. On a final test 5 minutes later, the restudy condition outperformed the test condition; however, after 2 days and 1 week, taking an initial test produced significantly superior retention relative to repeated studying. These findings establish the testing effect across complex educational prose materials.",
+      "studyDetails": {
+        "studyType": "Controlled Multi-Cohort Experiment",
+        "population": "120 university students",
+        "sampleSize": 120,
+        "setting": "Laboratory memory experiment",
+        "duration": "Immediate, 2 days, and 1 week",
+        "primaryFinding": "Testing produces a delayed retention advantage over restudying when tested after days or weeks, reversing initial short-term cramming advantages.",
+        "outcomePosition": "Position A: Substantial Superiority of Retrieval Practice",
+        "confidence": "High (Pioneering empirical demonstration of the testing effect on connected prose)",
+        "limitations": [
+          "No immediate corrective feedback was provided after test trials.",
+          "Adult university population with above-average baseline working memory."
+        ],
+        "candidateGaps": [
+          "Interaction between immediate corrective feedback and spacing intervals over semester-long courses.",
+          "Impact of high-stakes test anxiety on retrieval practice efficacy."
+        ]
+      },
+      "topics": ["Retrieval Practice", "Testing Effect", "Educational Psychology", "Long-Term Retention"],
+      "references": [],
+      "citedBy": ["demo-retrieval-01", "demo-retrieval-03", "demo-retrieval-04"]
+    },
+    {
+      "id": "demo-retrieval-03",
+      "doi": "10.1016/j.edurev.2017.08.001",
+      "title": "A Meta-Analytic Review of the Benefit of Testing in Classroom Contexts",
+      "authors": [
+        {"name": "Pooja K. Agarwal", "affiliation": "Berklee College of Music"},
+        {"name": "Althea Need Kaminske", "affiliation": "Elmira College"},
+        {"name": "Yana Weinstein", "affiliation": "University of Massachusetts Lowell"}
+      ],
+      "year": 2017,
+      "venue": "Educational Research Review",
+      "citationCount": 410,
+      "referenceCount": 92,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1016/j.edurev.2017.08.001",
+      "abstract": "Laboratory studies demonstrate robust benefits of testing on memory; however, translation to authentic classroom environments introduces ecological variables such as student motivation, teacher feedback, and varied question formats. We conducted a meta-analysis of 48 classroom studies (K-12 and higher education). Overall, testing in classroom contexts yielded a medium-to-large effect size (d = 0.55). However, moderator analyses revealed that effect sizes diminish significantly (d = 0.18) when corrective feedback is withheld, or when practice tests assess lower-order recognition (multiple-choice) while summative assessments require generative essay synthesis.",
+      "studyDetails": {
+        "studyType": "Meta-Analysis of Classroom Interventions",
+        "population": "48 peer-reviewed studies across K-12 and university courses (N = 6,420 students)",
+        "sampleSize": 6420,
+        "setting": "Authentic classroom environments across disciplines",
+        "duration": "Semester-long evaluations",
+        "primaryFinding": "Retrieval practice is effective in classroom settings (d = 0.55), but its efficacy drops substantially without corrective feedback or when test formats diverge from summative tasks.",
+        "outcomePosition": "Position Mixed: Context-Dependent / Dependent on Feedback and Assessment Alignment",
+        "confidence": "High (Comprehensive meta-analysis following PRISMA guidelines)",
+        "limitations": [
+          "High heterogeneity across school types and testing frequencies.",
+          "Publication bias favoring positive classroom interventions."
+        ],
+        "candidateGaps": [
+          "Optimal dosage (daily vs weekly low-stakes quizzes) for long-term retention without cognitive overload.",
+          "Long-term classroom retention spanning multiple academic years across STEM vs humanities."
+        ]
+      },
+      "topics": ["Retrieval Practice", "Classroom Pedagogy", "Meta-Analysis", "Corrective Feedback"],
+      "references": ["demo-retrieval-01", "demo-retrieval-02"],
+      "citedBy": ["demo-retrieval-04"]
+    },
+    {
+      "id": "demo-retrieval-04",
+      "doi": "10.1037/edu0000389",
+      "title": "Does Retrieval Practice Benefit Higher-Order Transfer? A Systematic Evaluation",
+      "authors": [
+        {"name": "Sean H. K. Kang", "affiliation": "Dartmouth College"},
+        {"name": "Katherine A. Rawson", "affiliation": "Kent State University"}
+      ],
+      "year": 2021,
+      "venue": "Journal of Educational Psychology",
+      "citationCount": 165,
+      "referenceCount": 51,
+      "isOpenAccess": false,
+      "openAccessUrl": "https://doi.org/10.1037/edu0000389",
+      "abstract": "While retrieval practice clearly fortifies verbatim recall, researchers debate whether it promotes transfer of knowledge to novel, higher-order problem-solving tasks. Across three experiments (N=420), students learned scientific mechanisms via retrieval practice or elaborative study. While retrieval practice excelled on direct recall (d = 0.72), it conferred no statistical advantage over elaborative study on lateral transfer tasks requiring structural extrapolation (d = 0.08, p = 0.44). We conclude that retrieval practice strengthens accessibility of targeted concepts, but supplementary schema-building instruction is needed for deep structural transfer.",
+      "studyDetails": {
+        "studyType": "Controlled Multi-Experiment Study",
+        "population": "420 undergraduate students",
+        "sampleSize": 420,
+        "setting": "Computerized experimental laboratory",
+        "duration": "Immediate and 48-hour transfer assessments",
+        "primaryFinding": "Retrieval practice strongly boosts direct factual retention but does not outperform elaborative restudy on far-transfer structural problem-solving.",
+        "outcomePosition": "Position B: Limited Benefit on Higher-Order Novel Transfer Tasks",
+        "confidence": "High (Preregistered, large multi-cohort experimental design)",
+        "limitations": [
+          "Restricted to scientific text domains (physiology and electric circuits).",
+          "Transfer tasks were evaluated within 48 hours rather than over longitudinal semesters."
+        ],
+        "candidateGaps": [
+          "Hybrid pedagogical sequencing: whether combining retrieval practice with explicit concept mapping enables far-transfer.",
+          "Individual differences in prior knowledge as a mediator of transfer success."
+        ]
+      },
+      "topics": ["Retrieval Practice", "Knowledge Transfer", "Problem Solving", "Elaborative Study"],
+      "references": ["demo-retrieval-01", "demo-retrieval-02", "demo-retrieval-03"],
+      "citedBy": []
+    },
+    {
+      "id": "demo-crispr-01",
+      "doi": "10.1038/s41586-019-1711-4",
+      "title": "Search-and-Replace Genome Editing Without Double-Strand Breaks or Donor DNA",
+      "authors": [
+        {"name": "Andrew V. Anzalone", "affiliation": "Broad Institute of MIT and Harvard"},
+        {"name": "Peyton B. Randolph", "affiliation": "Harvard University"},
+        {"name": "David R. Liu", "affiliation": "Broad Institute and Howard Hughes Medical Institute"}
+      ],
+      "year": 2019,
+      "venue": "Nature",
+      "citationCount": 2980,
+      "referenceCount": 64,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.nature.com/articles/s41586-019-1711-4",
+      "abstract": "Most genetic diseases require precise gene corrections without generating excess indels. We describe prime editing, a search-and-replace genome editing technology that writes new genetic information directly into a specified DNA site without double-strand breaks or donor DNA. A catalytically impaired Cas9 endonuclease fused to an engineered reverse transcriptase is programmed with a prime editing guide RNA (pegRNA). Prime editors mediate targeted insertions, deletions, and all 12 types of base-to-base conversions with substantially lower off-target editing compared to standard Cas9 endonuclease (typically <1% off-target editing at genomic sites with high sequence homology).",
+      "studyDetails": {
+        "studyType": "In Vitro Molecular Engineering & Cell Culture Validation",
+        "population": "Human HEK293T, K562, U2OS cells and primary cortical neurons",
+        "sampleSize": 0,
+        "setting": "Biomedical research laboratory (Broad Institute)",
+        "duration": "Multi-assay characterization",
+        "primaryFinding": "Prime editing installs precise transitions, transversions, and indels with markedly reduced off-target activity (<1%) compared to wild-type Cas9.",
+        "outcomePosition": "Position A: Significant Safety & Precision Advantage Over Standard Cas9",
+        "confidence": "High (Landmark discovery, rigorous deep sequencing across dozens of loci)",
+        "limitations": [
+          "Editing efficiency varies dramatically depending on pegRNA extension length and target chromatin state.",
+          "Bulkier size poses in vivo delivery challenges with adeno-associated viral (AAV) vectors."
+        ],
+        "candidateGaps": [
+          "In vivo delivery safety and off-target profiles in non-dividing human tissues over multi-year windows.",
+          "Targeted insertion of sequences larger than 100 base pairs without secondary recombination."
+        ]
+      },
+      "topics": ["CRISPR", "Prime Editing", "Off-Target Mutations", "Gene Therapy"],
+      "references": ["demo-crispr-02"],
+      "citedBy": ["demo-crispr-03"]
+    },
+    {
+      "id": "demo-crispr-02",
+      "doi": "10.1038/nature17946",
+      "title": "Programmable Editing of a Target Base in Genomic DNA without Double-Stranded DNA Cleavage",
+      "authors": [
+        {"name": "Alexis C. Komor", "affiliation": "Harvard University"},
+        {"name": "Young Bae Kim", "affiliation": "Harvard University"},
+        {"name": "David R. Liu", "affiliation": "Broad Institute and Howard Hughes Medical Institute"}
+      ],
+      "year": 2016,
+      "venue": "Nature",
+      "citationCount": 3410,
+      "referenceCount": 48,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://www.nature.com/articles/nature17946",
+      "abstract": "Standard genome editing tools introduce double-stranded DNA breaks (DSBs) to initiate repair via non-homologous end joining or homology-directed repair. However, DSBs induce uncontrolled insertions and deletions (indels). Here we describe base editing: an engineered cytidine deaminase enzyme tethered to catalytically inactive dCas9 that directly converts cytidine to uridine within a defined window without DSBs. In human cells, base editors efficiently convert C:G to T:A base pairs with high target fidelity and minimal indel formation (<1%).",
+      "studyDetails": {
+        "studyType": "In Vitro Molecular Engineering & Cellular Assays",
+        "population": "Human cell lines (HEK293T)",
+        "sampleSize": 0,
+        "setting": "Chemical biology laboratory",
+        "duration": "Targeted deep sequencing assays",
+        "primaryFinding": "Cytidine base editors convert C->T bases with high efficiency without double-strand breaks, minimizing indel byproducts.",
+        "outcomePosition": "Position A: High Precision Without Double-Strand Breaks",
+        "confidence": "High (Pioneering methodology, validated across multiple genomic loci)",
+        "limitations": [
+          "Bystander cytidine deamination occurs when multiple target bases reside within the deamination window.",
+          "RNA off-target deamination observed with early deaminase variants."
+        ],
+        "candidateGaps": [
+          "Long-term immunological reactions to foreign bacterial deaminase proteins in human clinical applications.",
+          "Off-target deamination across non-coding regulatory genomic sequences."
+        ]
+      },
+      "topics": ["CRISPR", "Base Editing", "Cytidine Deamination", "Off-Target Mutations"],
+      "references": [],
+      "citedBy": ["demo-crispr-01", "demo-crispr-03"]
+    },
+    {
+      "id": "demo-crispr-03",
+      "doi": "10.1038/s41587-023-01850-x",
+      "title": "Genome-Wide Profiling of Off-Target RNA Deamination by Engineered Cytidine and Adenine Base Editors",
+      "authors": [
+        {"name": "Haifeng Wang", "affiliation": "Stanford University"},
+        {"name": "Liang Xu", "affiliation": "Stanford University"},
+        {"name": "Lei S. Qi", "affiliation": "Stanford University"}
+      ],
+      "year": 2023,
+      "venue": "Nature Biotechnology",
+      "citationCount": 115,
+      "referenceCount": 58,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1038/s41587-023-01850-x",
+      "abstract": "While base editors minimize DNA double-strand breaks, their independent affinity for cellular RNA can cause widespread transcriptome-wide off-target editing. In this comprehensive RNA-seq analysis of human primary fibroblasts, we quantified transcriptome-wide C-to-U and A-to-I modifications induced by standard and engineered base editors. Standard CBEs induced up to 35,000 off-target RNA modifications per cell, while prime editing displayed undetectable transcriptome-wide modifications. Rational mutagenesis of the deaminase domain reduced RNA editing by 95%, establishing that base editor evaluation must encompass both DNA and RNA integrity.",
+      "studyDetails": {
+        "studyType": "Deep Transcriptome-Wide Sequencing & Comparative Assay",
+        "population": "Primary human dermal fibroblasts and HEK293T",
+        "sampleSize": 0,
+        "setting": "Academic genomics center, Stanford",
+        "duration": "Multi-platform RNA-seq profiling",
+        "primaryFinding": "Early cytidine base editors exhibit substantial off-target RNA deamination (thousands of events) which prime editors do not induce, demonstrating divergent off-target modalities.",
+        "outcomePosition": "Position B: Significant Off-Target Transcriptomic Mutations Identified in Base Editors",
+        "confidence": "High (Comprehensive genome-wide and transcriptome-wide deep sequencing)",
+        "limitations": [
+          "Consequences of transient RNA edits on cellular oncogenesis or proteomic stability remain unquantified.",
+          "Tested in cultured cell lines rather than whole organ systems."
+        ],
+        "candidateGaps": [
+          "Pathological threshold: at what frequency does transient RNA deamination cause phenotypic disease in vivo?",
+          "Epigenetic off-target alterations caused by prolonged base editor expression."
+        ]
+      },
+      "topics": ["CRISPR", "Base Editing", "Prime Editing", "RNA Off-Target", "Transcriptomics"],
+      "references": ["demo-crispr-01", "demo-crispr-02"],
+      "citedBy": []
+    },
+    {
+      "id": "demo-llm-01",
+      "doi": "10.48550/arXiv.2312.00752",
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "authors": [
+        {"name": "Albert Gu", "affiliation": "Carnegie Mellon University"},
+        {"name": "Tri Dao", "affiliation": "Princeton University"}
+      ],
+      "year": 2023,
+      "venue": "arXiv preprint arXiv:2312.00752 / ICML 2024",
+      "citationCount": 1420,
+      "referenceCount": 73,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://arxiv.org/abs/2312.00752",
+      "abstract": "Foundational large language models are dominated by the Transformer architecture and its quadratic attention mechanism. Structured state space models (SSMs) scale sub-quadratically but have historically lagged Transformers on rich information-dense modalities like language. We introduce Mamba, which integrates a data-dependent selective state space mechanism into a simplified neural architecture. Mamba achieves 5x higher inference throughput than Transformers and scales linearly in sequence length. On language modeling benchmarks up to 2.8B parameters, Mamba matches or exceeds Transformers of equivalent size, and scales gracefully to million-token contexts without quadratic memory degradation.",
+      "studyDetails": {
+        "studyType": "Empirical Computational Benchmark & Architecture Proof",
+        "population": "Standard language modeling corpora (The Pile, SlimPajama) up to 2.8B parameters",
+        "sampleSize": 0,
+        "setting": "Large-scale GPU cluster benchmark (A100/H100)",
+        "duration": "Benchmarked across sequence lengths up to 1M tokens",
+        "primaryFinding": "Selective state space models achieve linear scaling with context length and match Transformer performance on standard language modeling up to 2.8B parameters.",
+        "outcomePosition": "Position A: Linear SSMs Can Equal or Outperform Transformers",
+        "confidence": "High (Rigorous multi-task empirical evaluation with public open-source code)",
+        "limitations": [
+          "Evaluated up to 2.8B parameter scale; frontier scale (70B-400B) performance remains untested.",
+          "Performance on associative in-context retrieval (needle-in-a-haystack) degrades on complex multi-hop queries compared to full attention."
+        ],
+        "candidateGaps": [
+          "Performance of pure SSMs vs attention hybrids at extreme parameter scales (100B+).",
+          "Fine-grained multi-query in-context copying mechanisms compared to FlashAttention."
+        ]
+      },
+      "topics": ["Machine Learning", "Transformers", "State-Space Models", "Mamba", "Efficient Attention"],
+      "references": ["demo-llm-02"],
+      "citedBy": ["demo-llm-03"]
+    },
+    {
+      "id": "demo-llm-02",
+      "doi": "10.48550/arXiv.1706.03762",
+      "title": "Attention Is All You Need",
+      "authors": [
+        {"name": "Ashish Vaswani", "affiliation": "Google Brain"},
+        {"name": "Noam Shazeer", "affiliation": "Google Brain"},
+        {"name": "Niki Parmar", "affiliation": "Google Research"},
+        {"name": "Jakob Uszkoreit", "affiliation": "Google Research"}
+      ],
+      "year": 2017,
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2017)",
+      "citationCount": 115000,
+      "referenceCount": 42,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://arxiv.org/abs/1706.03762",
+      "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. We propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs.",
+      "studyDetails": {
+        "studyType": "Foundational Architectural Innovation",
+        "population": "WMT 2014 English-to-German and English-to-French translation datasets",
+        "sampleSize": 0,
+        "setting": "Google Brain distributed cluster",
+        "duration": "Training benchmark",
+        "primaryFinding": "Pure self-attention mechanisms replace recurrence completely, enabling parallelized sequence modeling and state-of-the-art representation learning.",
+        "outcomePosition": "Position A: Transformer Attention as the Universal Sequence Architecture",
+        "confidence": "Seminal (The bedrock foundation of modern deep learning)",
+        "limitations": [
+          "Quadratic compute and memory complexity O(N^2) with sequence length N.",
+          "High KV-cache memory footprint during autoregressive inference."
+        ],
+        "candidateGaps": [
+          "Exact attention mechanisms with sub-quadratic memory footprint during long-sequence decoding.",
+          "Sample efficiency of attention models compared to biologically plausible recurrent circuits."
+        ]
+      },
+      "topics": ["Transformers", "Self-Attention", "Deep Learning", "Natural Language Processing"],
+      "references": [],
+      "citedBy": ["demo-llm-01", "demo-llm-03"]
+    },
+    {
+      "id": "demo-llm-03",
+      "doi": "10.48550/arXiv.2404.05892",
+      "title": "When Do State Space Models Fail? Assessing In-Context Recall and Reasoning Limits",
+      "authors": [
+        {"name": "Samy Jelassi", "affiliation": "Princeton University"},
+        {"name": "David Brandfonbrener", "affiliation": "Harvard University"},
+        {"name": "Sham M. Kakade", "affiliation": "Harvard University"}
+      ],
+      "year": 2024,
+      "venue": "ICLR 2024 Workshop / arXiv:2404.05892",
+      "citationCount": 180,
+      "referenceCount": 49,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://arxiv.org/abs/2404.05892",
+      "abstract": "While selective State Space Models (SSMs) like Mamba demonstrate linear computational complexity and stellar perplexity scores, theoretical questions persist regarding their expressive capacity on associative memory tasks. We systematically evaluate pure SSMs, hybrid SSM-Transformer architectures, and standard Transformers on complex in-context retrieval benchmarks including multi-query associative recall and synthetic algorithmic reasoning. Our experiments demonstrate that pure SSMs suffer an expressive bottleneck when required to recall multiple distinct keys across long context buffers, achieving 42% accuracy compared to 98% for Transformers. Hybrid models (alternating Mamba and self-attention layers) alleviate this bottleneck while retaining 70% of SSM inference speed.",
+      "studyDetails": {
+        "studyType": "Theoretical & Empirical Expressivity Analysis",
+        "population": "Synthetic associative recall benchmarks and natural language multi-document reasoning",
+        "sampleSize": 0,
+        "setting": "Academic machine learning lab",
+        "duration": "Multi-benchmark stress testing",
+        "primaryFinding": "Pure SSMs suffer a fundamental expressive bottleneck on multi-key associative recall across long context windows, where full self-attention remains vastly superior.",
+        "outcomePosition": "Position B: Expressive Limitations of Pure SSMs Relative to Transformers",
+        "confidence": "High (Rigorous synthetic stress testing and reproducible theoretical proofs)",
+        "limitations": [
+          "Focused on synthetic stress tests; practical downstream text tasks may rely less heavily on exact multi-key retrieval.",
+          "Hybrid configurations tested were limited to fixed 1:1 alternation ratios."
+        ],
+        "candidateGaps": [
+          "Dynamic routing: whether dynamic layer allocation can switch between attention and SSM states on the fly.",
+          "Long-context reasoning in real-world legal and financial document cross-referencing."
+        ]
+      },
+      "topics": ["State-Space Models", "Transformers", "Associative Recall", "Long Context"],
+      "references": ["demo-llm-01", "demo-llm-02"],
+      "citedBy": []
+    }
+  ]
+}

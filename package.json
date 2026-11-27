@@ -1,0 +1,25 @@
+{
+  "name": "evidence-atlas",
+  "version": "1.0.0",
+  "description": "EvidenceAtlas - Unified Academic Research Workspace with Evidence Conflict & Gap Radar",
+  "main": "src/server/server.js",
+  "scripts": {
+    "start": "node src/server/server.js",
+    "dev": "node src/server/server.js",
+    "serve:ps": "powershell -ExecutionPolicy Bypass -File src/server/serve.ps1",
+    "serve:py": "python src/server/server.py",
+    "build:net": "cmd /c build.bat"
+  },
+  "keywords": [
+    "academic-research",
+    "evidence-synthesis",
+    "conflict-radar",
+    "literature-review",
+    "citation-network",
+    "systematic-review",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "author": "Joseph Tetteh (Parajose) (https://github.com/Parajose)",
+  "license": "MIT"
+}
